@@ -589,7 +589,7 @@ Open Source - Use at your own risk
 
 **LinSec-Audit** - Linux Security Scanner v1.0.0
 
-- **Developer**: Kanneci <kanneci@audit.local>
+- **Developer**: Kanneci <kanneci@gmail.com>
 - **GitHub**: https://github.com/kanneci/linsec-audit
 - **License**: MIT License
 
